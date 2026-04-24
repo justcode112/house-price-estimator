@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.pkl
+House Price Estimator_files/
+House Price Estimator.html
